@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="app">
+        <div id="on">ON</div>
+        <div id="off">OFF</div>
+        <button>ON/OFF전환</button>
+    </div>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+        let $on = $('#on');
+        let $off = $('#off');
+        let isOn = false;
+        $on.hide();
+        $('button').on('click', function() {
+            isOn = !isOn;
+            if(isOn) {
+                $on.hide();
+                $off.show();
+            } else {
+                $on.show();
+                $off.hide();
+            }
+        });
+    </script>
+</body>
+</html>
